@@ -1,5 +1,33 @@
 # Chronicle Blog - Full-Stack Blogging Platform Template
 
+⚠️ **COMMERCIAL LICENSE NOTICE** ⚠️
+
+This project is **proprietary software** and is **NOT free to use**. This is a **commercial product** intended for sale or licensing purposes.
+
+**License Terms:**
+- ❌ **NOT** covered under MIT, Apache, GPL, or any open-source license
+- ❌ **NOT** free to use, modify, or redistribute
+- ❌ **NOT** for public GitHub forking or cloning
+- ✅ **Licensed** for authorized purchase/licensing only
+- ✅ **Commercial** deployment rights included with purchase
+
+**Permitted Uses (With Valid License):**
+- ✅ Deploy as a commercial blogging platform
+- ✅ Customize for specific clients
+- ✅ Use for commercial website hosting
+- ✅ Integrate with commercial services
+
+**Prohibited Uses:**
+- ❌ Using without a valid commercial license
+- ❌ Publicly sharing or redistributing the code
+- ❌ Forking or cloning to create competing products
+- ❌ Using in open-source projects
+- ❌ Selling without explicit authorization
+
+For licensing inquiries, contact: **[Your Business Email]**
+
+---
+
 A complete, production-ready blogging platform template featuring **SSG (Static Site Generation)** for existing posts and **SSR (Server-Side Rendering)** for future posts. Built with Next.js 16, TypeScript, Tailwind CSS, Firebase, and GitHub as a headless CMS.
 
 **Current Design:** Magazine-style layout with featured posts, newsletter signup, and interactive comments.
