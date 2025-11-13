@@ -1,0 +1,40 @@
+name = "chronicle-blog"
+type = "javascript"
+account_id = ""
+workers_dev = true
+route = ""
+zone_id = ""
+compatibility_date = "2025-01-11"
+
+# Cloudflare Pages configuration
+pages_build_output_dir = ".next"
+
+# Enable Node.js compatibility for Next.js
+compatibility_flags = ["nodejs_compat"]
+
+# Environment variables for production
+[env.production]
+name = "chronicle-blog-production"
+
+[env.production.vars]
+GITHUB_OWNER = "your-github-username"
+GITHUB_REPO = "your-blog-repo"
+NEXT_PUBLIC_SITE_URL = "https://your-domain.com"
+NODE_ENV = "production"
+
+# Secrets (set these in Cloudflare Pages dashboard under Settings > Environment variables)
+# - GITHUB_TOKEN
+# - ADMIN_PASSWORD
+
+# Environment variables for development
+[env.development]
+name = "chronicle-blog-development"
+
+[env.development.vars]
+GITHUB_OWNER = "your-github-username"
+GITHUB_REPO = "your-blog-repo"
+NEXT_PUBLIC_SITE_URL = "http://localhost:3000"
+NODE_ENV = "development"
+
+# Build configuration
+build = { command = "npm run build", cwd = "." }
